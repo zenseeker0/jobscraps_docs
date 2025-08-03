@@ -1,0 +1,15 @@
+# MkDocs build directory
+/site/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS metadata
+.DS_Store
+
+# Logs
+*.log
+
+# Virtual env (if used locally)
+.venv/

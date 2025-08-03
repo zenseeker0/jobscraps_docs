@@ -1,0 +1,30 @@
+site_name: JobScraps Docs
+nav:
+  - Overview:
+      - Summary: docs/00-Overview/project-summary.md
+      - Elevator Pitches: docs/00-Overview/elevator-pitches.md
+  - Architecture:
+      - System Architecture: docs/01-Architecture/system-architecture.md
+      - Frontend Structure: docs/01-Architecture/frontend-modular-structure.md
+      - Architecture Diagram: docs/01-Architecture/architecture-diagram.mmd
+      - Data Flow: docs/01-Architecture/data-flow-diagram.mmd
+# (continue nav with rest of folders)
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.expand
+    - content.code.annotate
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.details
+  - pymdownx.tabbed
+  - pymdownx.emoji
